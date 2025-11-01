@@ -1,43 +1,43 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <nav class="navbar border-bottom navbar-expand-lg bg-body-tertiary">
-      <div class="container-fluid ps-5 ms-5">
-        <a class="navbar-brand ps-5 ms-5" href="#">
-          <img width={"21%"} src="media\logo.svg" />
-        </a>
+    <nav className="navbar border-bottom navbar-expand-lg bg-body-tertiary">
+      <div className="container-fluid ps-5 ms-5">
+        <Link className="navbar-brand ps-5 ms-5" to="/">
+          <img width="21%" src="media/logo.svg" alt="Logo" />
+        </Link>
 
-        <div class="collapse navbar-collapse " id="navbarSupportedContent">
-          <ul class="navbar-nav   me-auto mb-2 mb-lg-0">
-            <li class="nav-item ">
-              <a class="nav-link " aria-current="page" href="">
+        <div className="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+            <li className="nav-item">
+              <Link className="nav-link" to="/signup">
                 Signup
-              </a>
+              </Link>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">
+            <li className="nav-item">
+              <Link className="nav-link" to="/about">
                 About
-              </a>
+              </Link>
             </li>
-            <li class="nav-item">
-              <a class="nav-link " aria-current="page" href="">
+            <li className="nav-item">
+              <Link className="nav-link" to="/products">
                 Products
-              </a>
+              </Link>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">
+            <li className="nav-item">
+              <Link className="nav-link" to="/pricing">
                 Pricing
-              </a>
+              </Link>
             </li>
-            <li class="nav-item">
-              <a class="nav-link " aria-current="page" href="">
+            <li className="nav-item">
+              <Link className="nav-link" to="/support">
                 Support
-              </a>
+              </Link>
             </li>
-         
           </ul>
-          <form class="d-flex" role="search"></form>
+          <form className="d-flex" role="search"></form>
         </div>
       </div>
     </nav>

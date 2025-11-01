@@ -38,3 +38,10 @@ code {
   font-size: 0.7rem;
   color: #6c757d;
 }
+.pricing-hero img{
+  width:17rem;
+
+}
+.pricing-hero p{
+  font-size: 1.1rem;
+}

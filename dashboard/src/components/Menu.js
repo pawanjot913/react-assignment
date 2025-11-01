@@ -36,7 +36,7 @@ const Menu = () => {
            </Link>
           </li>
           <li>
-            <Link to="/postions" style={{textDecoration:"none"}} className={SelecteMenu===3 ? activeMenuClass:menuClass} onClick={()=>handleMenuClick(3)}>
+            <Link to="/positions" style={{textDecoration:"none"}} className={SelecteMenu===3 ? activeMenuClass:menuClass} onClick={()=>handleMenuClick(3)}>
             <p>Positions</p>
            </Link>
           </li>
