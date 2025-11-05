@@ -1,6 +1,16 @@
 import React from "react";
-import { holdings } from "../data/data";
+import {useState,useEffect} from "react";
+import axios from "axios";
 const Holdings = () => {
+  const [holdings, setHoldings] = useState([]);
+
+  useEffect(() => {
+    axios.get("http://localhost:3000/allholding")
+      .then((response) => {
+        setHoldings(response.data);
+      });
+  }, []);
+
   return (
     <>
       <h3 className="title">Holdings ({holdings.length})</h3>
@@ -18,7 +28,7 @@ const Holdings = () => {
             <th>Day chg.</th>
           </tr>
           {holdings.map((stock, index) => {
-            const curValue = stock.quantity * stock.qty;
+            const curValue = stock.price * stock.qty;
             const isProfit = curValue - stock.avg * stock.qty >= 0.0;
             const profClass = isProfit ? "profit" : "loss";
             const dayClass = stock.isLoss ? "loss" : "profit";
